@@ -1,0 +1,268 @@
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Playfair Display', serif;
+}
+
+body{
+background:#ffffff;
+color:#111;
+}
+
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+border-bottom:1px solid #eee;
+background:white;
+}
+
+.nav-logo{
+font-size:28px;
+font-weight:600;
+letter-spacing:4px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#000;
+font-size:14px;
+}
+
+nav a:hover{
+opacity:0.6;
+}
+
+
+/* SEARCH BAR */
+
+.search-box input{
+padding:8px 12px;
+border:1px solid #ccc;
+outline:none;
+}
+
+
+/* HERO VIDEO */
+
+.hero{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.bg-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+}
+
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:80px;
+letter-spacing:6px;
+}
+
+.hero-content p{
+margin-top:10px;
+font-size:18px;
+}
+
+.hero-content button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:white;
+cursor:pointer;
+font-size:14px;
+}
+
+
+/* COLLECTION SECTION */
+
+.collection{
+padding:80px;
+text-align:center;
+}
+
+.collection h2{
+font-size:30px;
+margin-bottom:50px;
+}
+
+
+/* GRID LAYOUT (3 ITEMS PER ROW) */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+max-width:1200px;
+margin:auto;
+}
+
+.item{
+text-align:center;
+}
+
+.item img{
+width:100%;
+height:420px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.item img:hover{
+transform:scale(1.05);
+}
+
+.item p{
+margin-top:12px;
+font-size:16px;
+}
+
+
+/* ABOUT + CONTACT PAGE */
+
+.page{
+max-width:800px;
+margin:auto;
+padding:100px 40px;
+text-align:center;
+}
+
+.page h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:30px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:1px solid #ccc;
+}
+
+.contact-form button{
+padding:12px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+
+/* FOOTER */
+
+footer{
+margin-top:80px;
+padding:40px;
+background:#111;
+color:white;
+text-align:center;
+}
+.ululul{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.ululul{
+position:relative;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.ululul-img{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+}
+
+.ululul-content{
+position:relative;
+text-align:center;
+color:white;
+z-index:2;
+}
+
+.ululul-content h1{
+font-size:80px;
+letter-spacing:6px;
+}
+
+.ululul-content p{
+margin-top:10px;
+font-size:18px;
+}
+.social-icons{
+position:absolute;
+bottom:30px;
+left:50%;
+transform:translateX(-50%);
+z-index:2;
+display:flex;
+gap:20px;
+}
+
+.social-icons a{
+color:white;
+font-size:20px;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+color:#ffcc00;
+}

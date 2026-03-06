@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-XBS7q95+/C6zz4VtA0v8wR8iD+M9FtE2uZTHT4gDKZBoPZfFltmJb5yX1MfnrJl5lO/vq5t3oj3ycYl6C1K+Ag==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<meta charset="UTF-8">
+<title>GYO Official</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<div class="nav-logo">GYO</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#">Women</a>
+<a href="#">Men</a>
+<a href="#">Collection</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search clothing...">
+</div>
+
+</header>
+<section class="ululul">
+
+<img src="ululul.jpg" class="ululul-img">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+<h1>GYO</h1>
+<p>Autumn Winter 2026</p>
+<button>Explore Collection</button>
+</div>
+
+</section>
+<div class="social-icons">
+<a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+<a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+<a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+</div>
+
+
+<section class="collection" id="collection">
+
+<h2>Latest Collection</h2>
+
+<div class="grid">
+
+<div class="item">
+<img src="1.jpg">
+<p>mush</p>
+</div>
+
+<div class="item">
+<img src="2.jpg">
+<p>Sss</p>
+</div>
+
+<div class="item">
+<img src="3.jpg">
+<p>Classic top</p>
+</div>
+
+<div class="item">
+<img src="4.jpg">
+<p>Modern lace</p>
+</div>
+
+<div class="item">
+<img src="5.jpg">
+<p>LuxCot</p>
+</div>
+
+<div class="item">
+<img src="6.jpg">
+<p>EleGon</p>
+</div>
+
+</div>
+</section><footer>
+<p>© 2026 GYO. All rights reserved.</p>
+</footer>
+
+<script>
+const search = document.getElementById("searchInput");
+search.addEventListener("keyup", function(){
+
+let filter = search.value.toLowerCase();
+let items = document.querySelectorAll(".item");
+
+items.forEach(function(item){
+
+let text = item.innerText.toLowerCase();
+
+if(text.includes(filter)){
+item.style.display="block";
+}else{
+item.style.display="none";
+}
+
+});
+
+});
+</script>
+
+
+</body>
+</html>
